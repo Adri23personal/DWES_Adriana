@@ -100,7 +100,7 @@ class Cliente
 }
 
 // Ejemplo de creación de Producto y Cliente
-$producto1 = new Producto('Videojuego', 50, 10);
+$producto1 = new Producto(1, 'Videojuego', 50, 10);
 $cliente1 = new Cliente('Laura', 'laura@email.com');
 
 // Realizar la compra
